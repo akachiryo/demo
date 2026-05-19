@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Demo Dashboard</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <div class="app-header__brand">Demo Dashboard</div>
+      <div class="app-header__user">ログイン中: yamada@example.com</div>
+    </header>
+
+    <main class="app-main">
+      <h1 class="app-main__title">今月の指標</h1>
+      <p class="app-main__lead">主要な KPI を一覧できる概況ダッシュボードです。</p>
+
+      <section class="card-grid">
+        <article class="card">
+          <div class="card__icon">💰</div>
+          <div class="card__label">売上</div>
+          <div class="card__value">¥12,480,300</div>
+          <div class="card__trend card__trend--up">▲ 8.4% (前月比)</div>
+        </article>
+        <article class="card">
+          <div class="card__icon">📦</div>
+          <div class="card__label">注文数</div>
+          <div class="card__value">3,210</div>
+          <div class="card__trend card__trend--up">▲ 12.1% (前月比)</div>
+        </article>
+        <article class="card">
+          <div class="card__icon">🆕</div>
+          <div class="card__label">新規ユーザー</div>
+          <div class="card__value">842</div>
+          <div class="card__trend card__trend--up">▲ 4.7% (前月比)</div>
+        </article>
+        <article class="card">
+          <div class="card__icon">🟢</div>
+          <div class="card__label">アクティブユーザー</div>
+          <div class="card__value">5,604</div>
+          <div class="card__trend card__trend--up">▲ 2.3% (前月比)</div>
+        </article>
+        <article class="card">
+          <div class="card__icon">↩️</div>
+          <div class="card__label">直帰率</div>
+          <div class="card__value">38.2%</div>
+          <div class="card__trend card__trend--down">▼ 1.5pt (改善)</div>
+        </article>
+        <article class="card">
+          <div class="card__icon">⏱️</div>
+          <div class="card__label">平均セッション</div>
+          <div class="card__value">4分18秒</div>
+          <div class="card__trend card__trend--up">▲ 0:21 (前月比)</div>
+        </article>
+        <article class="card">
+          <div class="card__icon">🎯</div>
+          <div class="card__label">コンバージョン</div>
+          <div class="card__value">3.7%</div>
+          <div class="card__trend card__trend--up">▲ 0.4pt (前月比)</div>
+        </article>
+        <article class="card">
+          <div class="card__icon">👁️</div>
+          <div class="card__label">ページビュー</div>
+          <div class="card__value">128,940</div>
+          <div class="card__trend card__trend--up">▲ 6.9% (前月比)</div>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>

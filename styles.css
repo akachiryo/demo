@@ -1,0 +1,100 @@
+:root {
+  --color-bg: #f5f6f8;
+  --color-surface: #ffffff;
+  --color-text: #1f2330;
+  --color-text-sub: #5a6072;
+  --color-primary: #3b6cf6;
+  --color-border: #d8dce5;
+  --color-up: #1f9b6e;
+  --color-down: #c44b4b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Hiragino Sans", sans-serif;
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 24px;
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.app-header__brand {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.app-header__user {
+  font-size: 13px;
+  color: var(--color-text-sub);
+}
+
+.app-main {
+  padding: 32px 24px 0;
+}
+
+.app-main__title {
+  margin: 0 0 4px;
+  font-size: 24px;
+}
+
+.app-main__lead {
+  margin: 0;
+  color: var(--color-text-sub);
+}
+
+.card-grid {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 16px;
+  padding: 24px;
+  overflow-x: auto;
+}
+
+.card {
+  min-width: 320px;
+  padding: 24px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.card__icon {
+  font-size: 28px;
+}
+
+.card__label {
+  font-size: 13px;
+  color: var(--color-text-sub);
+}
+
+.card__value {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.card__trend {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.card__trend--up {
+  color: var(--color-up);
+}
+
+.card__trend--down {
+  color: var(--color-down);
+}
